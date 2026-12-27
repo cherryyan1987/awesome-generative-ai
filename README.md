@@ -431,6 +431,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [AIVA](https://www.aiva.ai/) - AI-based music generation assistant. Choose from 250+ styles.
 - [Suno AI](https://suno.com/) - Anyone can make great music. No instrument needed, just imagination. From your mind to music.
 - [Udio](https://www.udio.com/) - Discover, create, and share music with the world.
+- [SunoPull](https://sunopull.com/) - AI music post-production workbench for browser-native stem separation, loudness/spectral diagnostics, de-shimmer restoration, and verifiable human-AI co-creation provenance. [#opensource](https://github.com/cherryyan1987/sunopull-provenance-benchmark)
 
 ## Other
 
